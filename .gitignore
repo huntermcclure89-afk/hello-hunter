@@ -1,0 +1,14 @@
+# Secret settings (passwords, keys) - never upload these
+.env
+.env.*
+!.env.example
+
+# Installed packages and build output
+node_modules/
+.vercel/
+dist/
+build/
+
+# Computer junk files
+.DS_Store
+Thumbs.db
